@@ -18,7 +18,7 @@ person2.introduce()
 class User:
     def __init__(self, username, email, password):
         self.username = username
-        self._email = email
+        self._email = email # protected attribute (starts with one underscore. Private attributes start with two.)
         self.password = password
         
     def log_in(self):
@@ -32,13 +32,13 @@ class User:
     def say_hi_to(self, other_user):
         print(f"Hello, {other_user.username}. I'm {self.username}")
     
-# "Java-style" examples of getters and setters
+# "Java-style" examples of getter and setter methods
     def get_email(self):
         print(f"Email accessed at {datetime.now()}")
         return self._email
         
     def set_email(self, new_email):
-        if "@" not in new_email:
+        if "@" not in new_email: # validation in a setter method
             print("Invalid Email.")
         else:
             self._email = new_email
