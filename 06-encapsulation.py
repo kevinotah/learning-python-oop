@@ -38,6 +38,3 @@ print(f"{account2.balance}\n")
 
 account2.withdraw(50)
 print(f"{account2.balance}\n")
-
-
-# current P-OOP video timestamp: 1:55:10
