@@ -24,5 +24,3 @@ class EmailService:
         
 email1 = EmailService()
 email1.send_email()
-
-# current P-OOP video timestamp: 2:01:30
